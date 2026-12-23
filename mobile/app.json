@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "FreshCart",
+    "slug": "freshcart",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#0E6E6A",
+    "ios": {
+      "bundleIdentifier": "com.freshcart.app",
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "FreshCart uses your location to find your delivery address and show delivery partners where to go."
+      }
+    },
+    "android": {
+      "package": "com.freshcart.app",
+      "permissions": ["ACCESS_FINE_LOCATION", "ACCESS_COARSE_LOCATION"]
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "FreshCart uses your location to find your delivery address and show delivery partners where to go."
+        }
+      ]
+    ]
+  }
+}
